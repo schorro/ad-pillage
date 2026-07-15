@@ -1,0 +1,33 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.bin
+*.pyc
+__pycache__/
+
+# Build artifacts
+build/
+dist/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Security
+.env
+*.pem
+*.key
+*.pfx
+id_rsa
+id_ed25519
+credentials
+.netrc
+.npmrc
